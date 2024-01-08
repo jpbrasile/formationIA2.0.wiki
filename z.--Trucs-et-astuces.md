@@ -1,0 +1,2 @@
+- Pour faire une impression d'écran sous windows : Touche Windows+MAj+S
+- Pour insérer l'image dans le wiki: télécharger l'image puis simple upload au point de la page wiki où l'on veut mettre l'image
