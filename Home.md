@@ -14,3 +14,8 @@ Une telle formation, pour les enfants de 7 à 77 ans, comme dirait Hergé, doit 
 La formation sera orientée essentiellement sur des outils gratuits, le plus souvent open source car il offre une plus grande facilité pour les intégrer dans nos propres développements.
 Nous allons assembler pas à pas les diverses briques d’une IA telle qu’elle se profile aujourd’hui. Chacune des briques fera l’objet d’approfondissement par la suite.
 La dernière révolution dans le domaine de l'intelligence artificielle (IA) a été marquée par la mise à disposition publique de ChatGPT par OpenAI, un événement survenu il y a un peu plus d'un an. Cette révolution est principalement due à l'utilisation d'un "large language model" (LLM), qui représente une avancée significative dans la compréhension et la génération du langage naturel par les machines
+
+## Quel LLM open source? ##
+en local avec: [LM studio](https://lmstudio.ai/)
+sur le cloud avec [Kaggle](https://www.kaggle.com/)
+## GPT4 (et DALL-E 3) gratuit avec [colab.ai](https://copilot.microsoft.com/)
