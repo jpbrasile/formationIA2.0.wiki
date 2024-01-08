@@ -19,3 +19,4 @@ La dernière révolution dans le domaine de l'intelligence artificielle (IA) a �
 en local avec: [LM studio](https://lmstudio.ai/)
 sur le cloud avec [Kaggle](https://www.kaggle.com/)
 ## GPT4 (et DALL-E 3) gratuit avec [colab.ai](https://copilot.microsoft.com/)
+![copilotpng](https://github.com/jpbrasile/formationIA2.0/assets/8331027/5a71b93a-73b8-421b-812f-f46e73e82a28)
