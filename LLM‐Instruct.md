@@ -1,4 +1,5 @@
 La deuxième phase dans le développement des Large Language Models (LLM) est connue sous le nom de "LLM-Instruct". Cette phase représente une avancée significative par rapport aux modèles de base (LLM-base), offrant une capacité accrue de compréhension et de réponse aux requêtes.
+
 •	**Caractéristiques des LLM-Instruct**
 Enrichissement par des Bases de Données de Type "Question/Réponse" : L'une des étapes clés dans l'amélioration des LLM-Instruct est l'intégration et l'ajustement des paramètres à l'aide de bases de données spécialement conçues pour le format question/réponse. Cela permet au modèle d'apprendre non seulement à générer du texte, mais aussi à comprendre et à répondre de manière plus précise et contextuelle aux questions posées.
 
