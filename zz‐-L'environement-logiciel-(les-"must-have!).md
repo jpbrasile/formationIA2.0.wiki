@@ -22,6 +22,6 @@ Harpa.ai utilise un moteur IA hybride développé sur la base de ChatGPT et de s
 **Pour les personnes souhaitant se former à l'IA en tant que créateur**
 - git pour gérer les logiciels, github pour les stocker ainsi que des pages wiki qui peuvent servir de logbook , docker pour les faire tourner en local automatiquement, vscode pour les éditer et les faires tourner dans un terminal, anaconda pour les créer dans un environnement spécifique, LM studio pour les LLM, ComfyUI pour la création d'images, pinokio pour l'installation de logiciels dédiés à l'IA en un seul clic.
 
-- Pour utiliser des logiciels fonctionnant sur le cloud: un compte gmail pour s'inscrire, colab, kaggle et Huggingface pour disposer d'ordinateur virtuel avec carte GPU gratuitement     
+- Pour utiliser des logiciels fonctionnant sur le cloud: un compte gmail pour s'inscrire, colab, kaggle et Huggingface pour disposer d'ordinateur virtuel avec carte GPU gratuitement. [elevenlabs](https://elevenlabs.io/) pour transformer du texte en voix      
 
 
