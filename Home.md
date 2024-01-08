@@ -1,5 +1,4 @@
-Welcome to the formationIA2.0 wiki!
-**Motivation : **
+**Motivation :**
 -	L’IA est en train de révolutionner notre façon de vivre en nous offrant **d’immenses possibilités** et en nous mettant face à **d’immenses risques** si ses superpouvoirs sont utilisés à mauvais escient.
 -	Si l’on voit le verre à moitié vide, tous nos emplois sont menacés à court terme, les fakes news ressembleront aux vrais, des armes « intelligentes » pourront faire le sale boulot du moindre dictateur et nous pouvons céder à ses sirènes qui nous asserviront dans un monde virtuel où nous seront que spectateurs.
 -	Si l’on voit le verre à moitié plein, nous disposerons de serviteurs dédiés pour nous permettre de mener nos travaux dix fois plus vites et donc, si nous le choisissons, d’aller dix fois plus loin.
@@ -16,6 +15,10 @@ Nous allons assembler pas à pas les diverses briques d’une IA telle qu’elle
 La dernière révolution dans le domaine de l'intelligence artificielle (IA) a été marquée par la mise à disposition publique de ChatGPT par OpenAI, un événement survenu il y a un peu plus d'un an. Cette révolution est principalement due à l'utilisation d'un "large language model" (LLM), qui représente une avancée significative dans la compréhension et la génération du langage naturel par les machines
 
 ### Quel LLM open source?
+- voir les benchmarks: 
+    - https://www.reddit.com/r/LocalLLaMA/comments/18yp9u4/llm_comparisontest_api_edition_gpt4_vs_gemini_vs/
+    - https://huggingface.co/spaces/toloka/open-llm-leaderboard
+    - https://evalplus.github.io/leaderboard.html 
 - en local avec: [LM studio](https://lmstudio.ai/)
 - sur le cloud avec [Kaggle](https://www.kaggle.com/)
 
