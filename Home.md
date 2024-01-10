@@ -25,7 +25,7 @@ La dernière révolution dans le domaine de l'intelligence artificielle (IA) a �
 
 ### GPT4 (et DALL-E 3) gratuit avec [copilot(](https://copilot.microsoft.com/)
 ![copilotpng](https://github.com/jpbrasile/formationIA2.0/assets/8331027/5a71b93a-73b8-421b-812f-f46e73e82a28)
+![Capture d'écran 2024-01-10 163531](https://github.com/jpbrasile/formationIA2.0/assets/8331027/b2065eca-898e-466f-a023-b283849a756f)
 
-![Capture d'écran 2024-01-10 135139](https://github.com/jpbrasile/formationIA2.0/assets/8331027/e96ab874-1f79-4f2c-9259-01198568bbba)
 
 **Votre Mission : télécharger (sur PC et mobile) les trois logiciels et tester toutes les fonctionnalités en vert sur le tableau**
