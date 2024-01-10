@@ -1,3 +1,4 @@
+### C'est pour apprendre l'IA à vous rendre plus fort, sinon elle vous rendra plus bête
 **Motivation :**
 -	L’IA est en train de révolutionner notre façon de vivre en nous offrant **d’immenses possibilités** et en nous mettant face à **d’immenses risques** si ses superpouvoirs sont utilisés à mauvais escient.
 -	Si l’on voit le verre à moitié vide, tous nos emplois sont menacés à court terme, les fakes news ressembleront aux vrais, des armes « intelligentes » pourront faire le sale boulot du moindre dictateur et nous pouvons céder à ses sirènes qui nous asserviront dans un monde virtuel où nous seront que spectateurs.
@@ -25,3 +26,5 @@ La dernière révolution dans le domaine de l'intelligence artificielle (IA) a �
 ### GPT4 (et DALL-E 3) gratuit avec [colab.ai](https://copilot.microsoft.com/)
 ![copilotpng](https://github.com/jpbrasile/formationIA2.0/assets/8331027/5a71b93a-73b8-421b-812f-f46e73e82a28)
 ![Capture d'écran 2024-01-10 135139](https://github.com/jpbrasile/formationIA2.0/assets/8331027/e96ab874-1f79-4f2c-9259-01198568bbba)
+
+**Votre Mission : télécharger (sur PC et mobile) les trois logiciels et tester toutes les fonctionnalités en vert sur le tableau**
