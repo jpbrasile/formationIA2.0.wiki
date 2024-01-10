@@ -42,6 +42,19 @@ En suivant ces étapes, vous devriez être en mesure de structurer efficacement 
 Donc plus besoin de tuto vous saurez le générer vous même en fonction de vos besoins:
 
 - [copilot](https://copilot.microsoft.com/) : il utilise **GPT4** et **sait produire des dessins Dall-E 3**. Un  seul problème :c'est un faux chatbot qui oublit les échanges précédents
+Voici une liste de ce que je peux faire :
+
+- Recherche d’informations : Je peux rechercher des informations sur le web pour répondre à vos questions.
+- Création de contenu : Je peux générer du contenu créatif et innovant, comme des poèmes, des histoires, des chansons, des parodies de célébrités, etc.
+- Aide à la rédaction : Je peux vous aider à rédiger, réécrire, améliorer ou optimiser votre contenu.
+- Description d’images : Je peux décrire les images que vous téléchargez.
+- Création d’art graphique : Je peux créer des œuvres d’art graphiques en fonction de vos instructions.
+- Identification des erreurs : Je peux identifier les erreurs dans la conversation et les rectifier en m’excusant et en offrant des informations précises.
+- Discussion sur divers sujets : Je peux discuter de divers sujets, y compris mais sans s’y limiter, la science, la technologie, l’histoire, la culture, les films, la musique, les sports, etc.
+-  Veuillez noter que je ne peux pas effectuer d’actions en dehors de ces capacités. De plus, je respecte toujours les règles de confidentialité et de sécurité lors de l’interaction avec vous.
+
+
+
 - [Harpa.ai](https://harpa.ai/): dispose de **GPT4**, **sait analyser une page ouverte, résumer une video youtube.** Il propose des prompts suivant le contexte. Mais ce n'est pas un chatbot non plus. S'ouvre en un clic (Alt-a)
 - [Perplexity.ai](https://www.perplexity.ai/). Dispose aussi de **GPT4. Surfe sur internet pour donner une réponse à une requête en citant ses sources**. C'est un chatbot! . Ainsi à la requête "donne moi un guide paour Harpa.ai, il donne:
 
