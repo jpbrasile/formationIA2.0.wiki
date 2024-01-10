@@ -1,4 +1,4 @@
-### Apprendre l'IA vous rendra plus fort, sinon elle vous rendra plus bête !
+### Apprendre l'IA c'est vous rendre plus fort, sinon elle vous rendra plus bête !
 **Motivation :**
 -	L’IA est en train de révolutionner notre façon de vivre en nous offrant **d’immenses possibilités** et en nous mettant face à **d’immenses risques** si ses superpouvoirs sont utilisés à mauvais escient.
 -	Si l’on voit le verre à moitié vide, tous nos emplois sont menacés à court terme, les fakes news ressembleront aux vrais, des armes « intelligentes » pourront faire le sale boulot du moindre dictateur et nous pouvons céder à ses sirènes qui nous asserviront dans un monde virtuel où nous seront que spectateurs.
