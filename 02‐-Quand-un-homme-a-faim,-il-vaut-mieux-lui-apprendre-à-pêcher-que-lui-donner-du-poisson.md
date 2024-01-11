@@ -15,4 +15,6 @@ La réponse est à la fois oui et non:
 - La suite du tuto se fera donc essentiellement en utilisant ces outils, et ceux qu'ils nous permettront de forger, pour améliorer encore nos capacités et notre maîtrise de l'IA    
 
 ## Notre deuxième challenge : devenir programmeur grâce à l'IA
+
+Le tableau résumant les capacités de nos outils (en fin de [*](https://github.com/jpbrasile/formationIA2.0/wiki) montrent une carence dans l'exécution de code informatique  tel que Python. L'emploi de Python est pourtant obligatoire si on veut aller plus loin dans l'IA. Mais rassurer vous c'est l'IA qui va faire la majeure partie du boulot!  
   
