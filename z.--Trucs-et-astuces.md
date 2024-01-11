@@ -1,2 +1,3 @@
 - Pour faire une impression d'écran sous windows : Touche Windows+MAj+S
 - Pour insérer l'image dans le wiki: télécharger l'image puis simple upload au point de la page wiki où l'on veut mettre l'image
+- Pour obtenir de chatGPT un format markdown à couper/coller : "Fournis le contenu formaté en Markdown, présenté sous forme de chaîne de caractères " 
