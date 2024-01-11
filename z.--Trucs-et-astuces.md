@@ -1,3 +1,4 @@
 - Pour faire une impression d'écran sous windows : Touche Windows+MAj+S
 - Pour insérer l'image dans le wiki: télécharger l'image puis simple upload au point de la page wiki où l'on veut mettre l'image
 - Pour obtenir de chatGPT un format markdown à couper/coller : "Fournis le contenu formaté en Markdown, présenté sous forme de chaîne de caractères " 
+- Avec harpa.ai, j'ai eu beaucoup de mal à retrouver une remise à zéro, de la configuration, avec accès aux fonctions dépendant du contexte de la page en cours. En fait il suffit de supprimer les conversations précédentes en cliquant sur "DELETE" pour y parvenir 
