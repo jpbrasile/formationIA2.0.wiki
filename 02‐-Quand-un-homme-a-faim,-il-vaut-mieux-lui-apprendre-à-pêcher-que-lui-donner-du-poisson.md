@@ -22,12 +22,22 @@ D'ailleurs ce wiki présentera nos requêtes associé à l'hyperlien fournissant
 ### Avec quels outils ?
 - 3 cas sont possibles:
    - sur PC: l'avantage est la simplicité du déploiement du LLM, mais il nous faut installer Python, Anaconda, Git et LM Studio
-      - Perplexity: 
-[- Comment installer Python sur PC windows? - Comment installer Git ? - Comment installer Anaconda ? Donne le {résultat} sous forme markdown présenté sous forme de chaîne de caractères suivant le format """ {résultat} """](https://github.com/jpbrasile/formationIA2.0/wiki/Python,-Git,-Colab-sur-PC)
+      - **Python** est le langage de programmation que nous allons mettre en œuvre
+      - **Git** est un programme qui nous permet de "couper/coller" des logiciels hébergés par d'autres sur GitHub
+      - **Anaconda** nous permet d'encapsuler les ressources nécessaires à leurs mises en œuvre dans un environnement qui ne débordent pas sur les autres (nous y reviendrons)        
+[- Perplexity:- Comment installer Python sur PC Windows? - Comment installer Git ? - Comment installer Anaconda ? Donne le {résultat} sous forme markdown présenté sous forme de chaîne de caractères suivant le format """ {résultat} """](https://github.com/jpbrasile/formationIA2.0/wiki/Python,-Git,-Colab-sur-PC)
+- Avec ce prompt : je ne consomme qu'une ressource copilot de Perplexity au lieu de 3 (5 ressources renouvelées toutes les 4 heures) et j'obtiens une réponse que je peux couper/coller dans la page "z1: installation de Python, Git et anaconda sur PC) 
+- J'ai mis la page en hyperlien. Celle-ci comporte un hyperlien [BACK] qui permet de revenir à la page initiale
+- Je vous laisse le soin de faire de même pour LM Studio 
+   - **LM studio** permet de télécharger en un clic les LLM hébergés sur HuggingFace et de les mettre en œuvre 
+        - en mode chat (il conserve alors l'historique de la conversation)
+        - ou en mode API (il est alors accessible à partir d'un programme Python     
+
    - sur Colab
+[- Perplexity:- Fais moi un tuto complet sous la forme d'un "cheat sheet" de Colab et de Google Drive :leurs installations, les ressources disponibles gratuitement, leurs mises en œuvre. Donne le {résultat} sous forme markdown présenté sous forme de chaîne de caractères suivant le format """ {résultat} """](https://github.com/jpbrasile/formationIA2.0/wiki/Python,-Git,-Colab-sur-PC)
    - sur PC situé dans le cloud
 ### Avec quel LLM et environnement Python?
 ### Installation
 ### Premiers cas d'école 
 
-Avec ce prompt : je ne consomme qu'une ressource copilot de Perplexity au lieu de 3 (5 ressources renouvelées toutes les 4 heures) et j'obtiens une réponse que je peux couper/coller dans la page "z1: intallation de Python, Git et anaconda sur PC)   
+ 
