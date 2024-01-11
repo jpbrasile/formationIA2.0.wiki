@@ -27,3 +27,5 @@ Related
 comment installer pydoc-markdown avec conda
 comment utiliser pydoc-markdown pour créer la documentation d'une api python
 comment créer une documentation d'api python en utilisant pydoc-markdown
+
+[**BACK**](https://github.com/jpbrasile/formationIA2.0/wiki/02%E2%80%90-Quand-un-homme-a-faim,-il-vaut-mieux-lui-apprendre-%C3%A0-p%C3%AAcher-que-lui-donner-du-poisson)
