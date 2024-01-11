@@ -13,4 +13,6 @@ La réponse est à la fois oui et non:
 - oui car les outils qui vous sont fournis sont très puissants et peuvent effectivement faire beaucoup de choses
 - non car ces outils, "des Ferrari de l'IA" vous permettent certes de vous conduire très vite à votre objectif mais vous ne savez probablement pas encore la conduire. 
 - La suite du tuto se fera donc essentiellement en utilisant ces outils, et ceux qu'ils nous permettront de forger, pour améliorer encore nos capacités et notre maîtrise de l'IA    
+
+## Notre deuxième challenge : devenir programmeur grâce à l'IA
   
