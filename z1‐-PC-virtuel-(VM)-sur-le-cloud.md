@@ -18,4 +18,4 @@ Les meilleures offres de machines virtuelles gratuites fonctionnant sur Windows 
 
 Il est important de noter que bien que ces solutions offrent des versions gratuites, certaines fonctionnalités avancées peuvent nécessiter un coût supplémentaire. Assurez-vous de vérifier les détails et les licences spécifiques à chaque solution pour choisir celle qui convient le mieux à vos besoins.
 
-[**BACK**]()
+[**BACK**](https://github.com/jpbrasile/formationIA2.0/wiki/z1%E2%80%90-PC-virtuel-(VM)-sur-le-cloud)
