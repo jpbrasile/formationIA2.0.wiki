@@ -36,6 +36,8 @@ D'ailleurs ce wiki présentera nos requêtes associé à l'hyperlien fournissant
    - sur Colab
 [- Perplexity:- Fais moi un tuto complet sous la forme d'un "cheat sheet" de Colab et de Google Drive :leurs installations, les ressources disponibles gratuitement, leurs mises en œuvre. Donne le {résultat} sous forme markdown présenté sous forme de chaîne de caractères suivant le format """ {résultat} """](https://github.com/jpbrasile/formationIA2.0/wiki/Python,-Git,-Colab-sur-PC)
    - sur PC situé dans le cloud
+[Perplexity: Trouve des ressources de PC virtuels gratuits (freemium) sur internet fonctionnant sous Windows et  permettant d'accéder à toutes les ressources d'un PC normal. Fais moi un tuto complet sous la forme d'un "cheat sheet" de leurs installations , des ressources dont je pourrais disposer et de leurs mises en œuvre. Donne le {résultat} sous forme markdown présenté sous forme de chaîne de caractères suivant le format """ {résultat} """]()
+
 ### Avec quel LLM et environnement Python?
 ### Installation
 ### Premiers cas d'école 
