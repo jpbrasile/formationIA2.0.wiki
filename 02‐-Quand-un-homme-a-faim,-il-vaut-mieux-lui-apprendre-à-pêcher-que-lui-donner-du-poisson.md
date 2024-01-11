@@ -20,6 +20,11 @@ Le tableau résumant les capacités de nos outils (en fin de [Home](https://gith
 D'ailleurs ce wiki présentera nos requêtes associé à l'hyperlien fournissant la réponse. Ainsi la réponse dans trois mois sera-t-elle différente car l'IA évolue très vite et les solutions d'aujourd'hui ne sont pas celle de demain 
 ## Road Map:
 ### Avec quels outils ?
+- 3 cas sont possibles:
+   - sur PC: l'avantage est la simplicité du déploiement du LLM, mais il nous faut installer Python, Anaconda, Git et LM Studio
+      - Perplexity: Comment installer Python ?
+   - sur Colab
+   - sur PC situé dans le cloud
 ### Avec quel LLM et environnement Python?
 ### Installation
 ### Premiers cas d'école 
