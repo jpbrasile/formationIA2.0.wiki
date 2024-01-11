@@ -23,12 +23,9 @@ D'ailleurs ce wiki présentera nos requêtes associé à l'hyperlien fournissant
 - 3 cas sont possibles:
    - sur PC: l'avantage est la simplicité du déploiement du LLM, mais il nous faut installer Python, Anaconda, Git et LM Studio
       - Perplexity: 
-[- Comment installer Python sur PC windows? 
-- Comment installer Git ?
-- Comment installer Anaconda ? 
-Donne le {résultat} sous forme markdown présenté sous forme de chaîne de caractères suivant le format """ {résultat} """
+[- Comment installer Python sur PC windows? - Comment installer Git ? - Comment installer Anaconda ? Donne le {résultat} sous forme markdown présenté sous forme de chaîne de caractères suivant le format """ {résultat} """](https://github.com/jpbrasile/formationIA2.0/wiki/Python,-Git,-Colab-sur-PC)
    - sur Colab
-   - sur PC situé dans le cloud]
+   - sur PC situé dans le cloud
 ### Avec quel LLM et environnement Python?
 ### Installation
 ### Premiers cas d'école 
