@@ -16,5 +16,5 @@ La réponse est à la fois oui et non:
 
 ## Notre deuxième challenge : devenir programmeur grâce à l'IA
 
-Le tableau résumant les capacités de nos outils (en fin de [*](https://github.com/jpbrasile/formationIA2.0/wiki) montrent une carence dans l'exécution de code informatique  tel que Python. L'emploi de Python est pourtant obligatoire si on veut aller plus loin dans l'IA. Mais rassurer vous c'est l'IA qui va faire la majeure partie du boulot!  
+Le tableau résumant les capacités de nos outils (en fin de [Home](https://github.com/jpbrasile/formationIA2.0/wiki)) montrent une carence dans l'exécution de code informatique  tel que Python. L'emploi de Python est pourtant obligatoire si on veut aller plus loin dans l'IA. Mais rassurez vous c'est l'IA qui va faire la majeure partie du boulot!  
   
