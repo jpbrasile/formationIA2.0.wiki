@@ -30,4 +30,4 @@ D'ailleurs ce wiki présentera nos requêtes associé à l'hyperlien fournissant
 ### Installation
 ### Premiers cas d'école 
 
-  
+Avec ce prompt : je ne consomme qu'une ressource copilot de Perplexity au lieu de 3 (5 ressources renouvelées toutes les 4 heures) et j'obtiens une réponse que je peux couper/coller dans la page "z1: intallation de Python, Git et anaconda sur PC)   
