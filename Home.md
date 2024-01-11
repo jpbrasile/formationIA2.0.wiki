@@ -15,7 +15,7 @@ La formation sera orientée essentiellement sur des outils gratuits, le plus sou
 Nous allons assembler pas à pas les diverses briques d’une IA telle qu’elle se profile aujourd’hui. Chacune des briques fera l’objet d’approfondissement par la suite.
 La dernière révolution dans le domaine de l'intelligence artificielle (IA) a été marquée par la mise à disposition publique de ChatGPT par OpenAI, un événement survenu il y a un peu plus d'un an. Cette révolution est principalement due à l'utilisation d'un "large language model" (LLM), qui représente une avancée significative dans la compréhension et la génération du langage naturel par les machines
 
-### Quel LLM open source?
+**Quel LLM open source?**
 - voir les benchmarks: 
     - https://www.reddit.com/r/LocalLLaMA/comments/18yp9u4/llm_comparisontest_api_edition_gpt4_vs_gemini_vs/
     - https://huggingface.co/spaces/toloka/open-llm-leaderboard
@@ -23,7 +23,7 @@ La dernière révolution dans le domaine de l'intelligence artificielle (IA) a �
 - en local avec: [LM studio](https://lmstudio.ai/)
 - sur le cloud avec [Kaggle](https://www.kaggle.com/)
 
-### GPT4 (et DALL-E 3) gratuit avec [copilot(](https://copilot.microsoft.com/)
+### GPT4 (et DALL-E 3) gratuit avec [copilot](https://copilot.microsoft.com/)
 ![copilotpng](https://github.com/jpbrasile/formationIA2.0/assets/8331027/5a71b93a-73b8-421b-812f-f46e73e82a28)
 ![Capture d'écran 2024-01-10 163531](https://github.com/jpbrasile/formationIA2.0/assets/8331027/b2065eca-898e-466f-a023-b283849a756f)
 
