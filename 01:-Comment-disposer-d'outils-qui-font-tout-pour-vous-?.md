@@ -4,7 +4,7 @@ Il faut en priorité:
 ## Retrouver rapidement ce que vous avez appris
 Il vous suffit de structurer le résultat de vos travaux sous la forme d'un wiki Github. Voilà le guide pour le faire généré par perplexity.ai:
 
-Je voudrais retrouver rapidement ce que j'apprends en structurant le résultat de mes travaux sous la forme d'un wiki Github. comment faire ?
+Je voudrais retrouver rapidement ce que j'apprends en structurant le résultat de mes travaux sous la forme d'un wiki Github. comment faire, donne le résultat avec le style markdown   ?
 
 Sources
 https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis favicon
