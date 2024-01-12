@@ -45,6 +45,8 @@ D'ailleurs ce wiki présentera nos requêtes associé à l'hyperlien fournissant
  
  ### Travail sur le cloud: Installation de Colab et de google drive avec l'aide de l'IA:
 [- Perplexity:- Fais moi un tuto complet sous la forme d'un "cheat sheet" de Colab et de Google Drive :leurs installations, les ressources disponibles gratuitement, leurs mises en œuvre. Donne le {résultat} sous forme markdown présenté sous forme de chaîne de caractères suivant le format """ {résultat} """,N'écris rien avant, ni après.](https://github.com/jpbrasile/formationIA2.0/wiki/Python,-Git,-Colab-sur-PC)
+
+Autres possibilités de notebook sur le cloud:  [Deepnote](https://deepnote.com/pricing) et [Kaggle](https://www.kaggle.com/) 
    
 ### Disposer d'un PC virtuel gratuit    
 [perplexity:Find 6 cloud gpu free plans and put the result of your finding in a {table} that include:   name, key characteristics and web link to their site.  {table} should be in markdown format. You will output this sequence of characters : """ {table} """. Nothing else.](https://github.com/jpbrasile/formationIA2.0/wiki/z1%E2%80%90-Free-Cloud-GPU-plan)
