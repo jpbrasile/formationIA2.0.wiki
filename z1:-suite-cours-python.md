@@ -34,3 +34,5 @@ Ici, `saluer` est une fonction qui prend un paramètre `nom`. Lorsque vous appel
 
 ## Conclusion
 Les fonctions sont un outil puissant en Python qui vous permet de réutiliser du code et de le structurer de manière plus lisible et gérable. Continuez à explorer et à vous amuser avec elles !
+
+[BACK](https://github.com/jpbrasile/formationIA2.0/wiki/02%E2%80%90-Quand-un-homme-a-faim,-il-vaut-mieux-lui-apprendre-%C3%A0-p%C3%AAcher-que-lui-donner-du-poisson)
