@@ -65,6 +65,7 @@ Des améliorations apparaissent très régulièrement, vous pourrez donc choisir
 En local, leurs mises en œuvre avec LM Studio est très facile. Sinon sur Colab, nous demandons à Perplexity comment faire:
 [perplexity: Donne un guide succinct sur la façon de mettre en œuvre un LLM de HuggingFace sur Colab](https://github.com/jpbrasile/formationIA2.0/wiki/z1:-LLM-sur-Colab)       
 ### Installation
+Dans Colab, nous suivons [un des liens](https://huggingface.co/docs/transformers/llm_tutorial) fournit par Perplexity, sans oublier de requérir le "run time type" T4 pour disposer d'un GPU (▼ en haut à droite). Il  dispose lui même d'un lien sur un notebook Colab que nous ouvrons ! 
 ### Premiers cas d'école 
 https://github.com/Poly186-AI-DAO/AutoGen-Snake-Game/blob/master/snake_dev_team.py
 
