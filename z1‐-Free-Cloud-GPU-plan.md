@@ -32,3 +32,5 @@ Google Compute Engine	Provides graphics processing units (GPUs) that can be adde
 [6](https://cloud.google.com/compute/docs/gpus)
 [10](https://cloud.google.com/compute/gpus-pricing)
 .	[Google Compute Engine](https://cloud.google.com/compute/docs/gpus)
+
+[back](https://github.com/jpbrasile/formationIA2.0/wiki/02%E2%80%90-Quand-un-homme-a-faim,-il-vaut-mieux-lui-apprendre-%C3%A0-p%C3%AAcher-que-lui-donner-du-poisson)
