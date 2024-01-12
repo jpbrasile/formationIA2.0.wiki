@@ -25,3 +25,5 @@ Ici, x est une variable qui contient le nombre 5, et y est une variable qui cont
 
 Conclusion
 Voilà pour les bases de Python ! Avec ces connaissances, vous êtes prêt à commencer à explorer ce langage de programmation passionnant. Amusez-vous bien !
+
+[BACK](https://github.com/jpbrasile/formationIA2.0/wiki/02%E2%80%90-Quand-un-homme-a-faim,-il-vaut-mieux-lui-apprendre-%C3%A0-p%C3%AAcher-que-lui-donner-du-poisson)
