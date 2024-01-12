@@ -37,6 +37,10 @@ D'ailleurs ce wiki présentera nos requêtes associé à l'hyperlien fournissant
 - Vous pouvez de la même manière créer vos propres tutos en fonction de votre contexte:
 
 [Copilot: Tu es un professeur doué avec les enfants et spécialisé dans le langage Python. Fais moi un court simple, concis et amusant pour m'en faire comprendre les bases. Fournis moi le {résultat} sous la forme Markdown en une succession de chaîne de caractères: """ {résultat} """. N'écris rien avant, ni après.](https://github.com/jpbrasile/formationIA2.0/wiki/z1:-Cours-Python-pour-enfant) 
+
+- Comme on est en mode "chat" avec copilot on peux lui demander des prolongements, tout simplement il se souvient du contexte (ici : pour un enfant et en mode markdown". Donc on peut poursuivre:
+
+[copilot: et pour comprendre les fonctions ?](https://github.com/jpbrasile/formationIA2.0/wiki/z1:-suite-cours-python) 
  
    - sur Colab:
 
