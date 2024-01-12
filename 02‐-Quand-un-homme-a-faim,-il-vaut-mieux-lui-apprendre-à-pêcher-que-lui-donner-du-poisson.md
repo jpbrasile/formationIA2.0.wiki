@@ -28,8 +28,9 @@ D'ailleurs ce wiki présentera nos requêtes associé à l'hyperlien fournissant
       - **LM Studio** permet de télécharger en un clic les LLM hébergés sur HuggingFace et de les mettre en œuvre 
         - en mode chat (il conserve alors l'historique de la conversation)
         - ou en mode API (il est alors accessible à partir d'un programme Python
-        - **VS Code** permet d'éditer le code python (ou autre) et le faire tourner dans un terminal      
-### Installation de l'environnement PC nécessaire au codage avec l'aide de l'IA       
+        - **VS Code** permet d'éditer le code python (ou autre) et le faire tourner dans un terminal  
+    - Sur Colab: Il n'y a plus besoin d'installer le moindre environnement: Colab nous offre un environnement prédéfini sous forme de notebook Jupyter.     
+### Travail en local : Créons notre environnement avec l'aide de l'IA       
 [- Perplexity:- Comment installer Python sur PC Windows? - Comment installer Git ? - Comment installer Anaconda ? Donne le {résultat} sous forme markdown présenté sous forme de chaîne de caractères suivant le format """ {résultat} """. N'écris rien avant, ni après.](https://github.com/jpbrasile/formationIA2.0/wiki/Python,-Git,-Colab-sur-PC)
 - Avec ce prompt : je ne consomme qu'une ressource copilot de Perplexity au lieu de 3 (5 ressources renouvelées toutes les 4 heures) et j'obtiens une réponse que je peux couper/coller dans la page "z1: installation de Python, Git et anaconda sur PC).(En fait, j'ai relancé la requête sans activer copilot et ça marche très bien!) 
 - J'ai mis la page en hyperlien. Celle-ci comporte un hyperlien [BACK] qui permet de revenir à la page initiale. Pour avoir cet hyperlien sans sortir du mode édition, il suffit d'ouvrir une deuxième page web sur le wiki.
@@ -42,12 +43,11 @@ D'ailleurs ce wiki présentera nos requêtes associé à l'hyperlien fournissant
 
 [copilot: et pour comprendre les fonctions ?](https://github.com/jpbrasile/formationIA2.0/wiki/z1:-suite-cours-python) 
  
-   - sur Colab:
-
+ ### Travail sur le cloud: Installation de Colab et de google drive avec l'aide de l'IA:
 [- Perplexity:- Fais moi un tuto complet sous la forme d'un "cheat sheet" de Colab et de Google Drive :leurs installations, les ressources disponibles gratuitement, leurs mises en œuvre. Donne le {résultat} sous forme markdown présenté sous forme de chaîne de caractères suivant le format """ {résultat} """,N'écris rien avant, ni après.](https://github.com/jpbrasile/formationIA2.0/wiki/Python,-Git,-Colab-sur-PC)
    
-- sur PC situé dans le cloud (VM): Nous n'avons pas trouvé d'option freemium   
-
+### Disposer d'un PC virtuel gratuit    
+[perplexity:Find 6 cloud gpu free plans and put the result of your finding in a {table} that include:   name, key characteristics and web link to their site.  {table} should be in markdown format. You will output this sequence of characters : """ {table} """. Nothing else.](https://github.com/jpbrasile/formationIA2.0/wiki/z1%E2%80%90-Free-Cloud-GPU-plan)
 
 
 ### Avec quel LLM et environnement Python?
