@@ -30,8 +30,8 @@ D'ailleurs ce wiki présentera nos requêtes associé à l'hyperlien fournissant
         - ou en mode API (il est alors accessible à partir d'un programme Python
       - ** VS Code** permet d'éditer le code python (ou autre) et le faire tourner dans un terminal      
        
-[- Perplexity:- Comment installer Python sur PC Windows? - Comment installer Git ? - Comment installer Anaconda ? Donne le {résultat} sous forme markdown présenté sous forme de chaîne de caractères suivant le format """ {résultat} """](https://github.com/jpbrasile/formationIA2.0/wiki/Python,-Git,-Colab-sur-PC)
-- Avec ce prompt : je ne consomme qu'une ressource copilot de Perplexity au lieu de 3 (5 ressources renouvelées toutes les 4 heures) et j'obtiens une réponse que je peux couper/coller dans la page "z1: installation de Python, Git et anaconda sur PC) 
+[- Perplexity:- Comment installer Python sur PC Windows? - Comment installer Git ? - Comment installer Anaconda ? Donne le {résultat} sous forme markdown présenté sous forme de chaîne de caractères suivant le format """ {résultat} """. N'écrit rien avant, ni après.](https://github.com/jpbrasile/formationIA2.0/wiki/Python,-Git,-Colab-sur-PC)
+- Avec ce prompt : je ne consomme qu'une ressource copilot de Perplexity au lieu de 3 (5 ressources renouvelées toutes les 4 heures) et j'obtiens une réponse que je peux couper/coller dans la page "z1: installation de Python, Git et anaconda sur PC).(En fait, j'ai relancé la requête sans activer copilot et ça marche très bien!) 
 - J'ai mis la page en hyperlien. Celle-ci comporte un hyperlien [BACK] qui permet de revenir à la page initiale. Pour avoir cet hyperlien sans sortir du mode édition, il suffit d'ouvrir une deuxième page web sur le wiki.
 - Je vous laisse le soin de faire de même pour LM Studio et VS code.
 - Vous pouvez de la même manière créer vos propres tutos en fonction de votre contexte:
