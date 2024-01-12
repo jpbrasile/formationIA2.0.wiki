@@ -51,9 +51,21 @@ Autres possibilités de notebook sur le cloud:  [Deepnote](https://deepnote.com/
 ### Disposer d'un PC virtuel gratuit    
 [perplexity:Find 6 cloud gpu free plans and put the result of your finding in a {table} that include:   name, key characteristics and web link to their site.  {table} should be in markdown format. You will output this sequence of characters : """ {table} """. Nothing else.](https://github.com/jpbrasile/formationIA2.0/wiki/z1%E2%80%90-Free-Cloud-GPU-plan)
 
-
 ### Avec quel LLM et environnement Python?
+Notre objectif est de créer un LLM open-source qui, comme pour la version pro de ChatGPT, peut répondre à des questions complexes en:
+- créant le code python susceptible de répondre à la question
+- exécute ce code, le cas échéant plusieurs fois s'il est nécessaire de corriger des erreurs. 
+
+Les LLM aillant la meilleure capacité de créer du code sont évalués dans [canAIcode](https://huggingface.co/spaces/mike-ravkine/can-ai-code-results)
+![Capture d'écran 2024-01-12 143740](https://github.com/jpbrasile/formationIA2.0/assets/8331027/4d3e4fe8-3af2-4111-8a00-eb770d2edc44)
+et dans [EvalPlus](https://evalplus.github.io/leaderboard.html)
+![Capture d'écran 2024-01-12 144451](https://github.com/jpbrasile/formationIA2.0/assets/8331027/94b31da7-d33d-43ac-a028-250f8b34a757)
+
+Des améliorations apparaissent très régulièrement, vous pourrez donc choisir le meilleurs candidats correspondants à vos critères en suivant les liens précédents.
+En local, leurs mises en œuvre avec LM Studio est très facile. Sinon sur Colab, nous demandons à Perplexity comment faire:
+[perplexity: Donne un guide succinct sur la façon de mettre en œuvre un LLM de HuggingFace sur Colab](https://github.com/jpbrasile/formationIA2.0/wiki/z1:-LLM-sur-Colab)       
 ### Installation
 ### Premiers cas d'école 
+https://github.com/Poly186-AI-DAO/AutoGen-Snake-Game/blob/master/snake_dev_team.py
 
  
