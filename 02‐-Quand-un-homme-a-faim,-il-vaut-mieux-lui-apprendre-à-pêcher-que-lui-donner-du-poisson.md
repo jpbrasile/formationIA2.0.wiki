@@ -16,39 +16,40 @@ La réponse est à la fois oui et non:
 
 ## Notre deuxième challenge : devenir programmeur grâce à l'IA
 
-Le tableau résumant les capacités de nos outils (en fin de [Home](https://github.com/jpbrasile/formationIA2.0/wiki)) montrent une carence dans l'exécution de code informatique  tel que Python par ces dernier. L'emploi de Python est pourtant obligatoire si on veut aller plus loin dans nos LLM. Mais rassurez vous c'est l'IA qui va faire la majeure partie du boulot!  
-D'ailleurs ce wiki présentera nos requêtes associé à l'hyperlien fournissant la réponse. Ainsi la réponse dans trois mois sera-t-elle différente car l'IA évolue très vite et les solutions d'aujourd'hui ne sont pas celle de demain 
+Le tableau résumant les capacités de nos outils (en fin de [Home](https://github.com/jpbrasile/formationIA2.0/wiki)) montrent une carence dans l'exécution de codes informatiques tels que Python par ces derniers. L'emploi de Python est pourtant obligatoire si on veut aller plus loin dans nos LLM. Mais rassurez vous c'est l'IA qui va faire la majeure partie du boulot!  
+D'ailleurs ce wiki présentera nos requêtes associées aux hyperliens fournissant la réponse. Ainsi la réponse dans trois mois sera-t-elle différente car l'IA évolue très vite et les solutions d'aujourd'hui ne sont pas celles de demain 
 ## Road Map:
 ### Avec quels outils ?
 - 3 cas sont possibles:
-   - sur PC: l'avantage est la simplicité du déploiement du LLM, mais il nous faut installer Python, Git ,Anaconda, LM Studio et VS Code
+   - **sur votre PC**: l'avantage est la simplicité du déploiement du LLM, mais il nous faut installer Python, Git ,Anaconda, LM Studio et VS Code
       - **Python** est le langage de programmation que nous allons mettre en œuvre
       - **Git** est un programme qui nous permet de "couper/coller" des logiciels hébergés par d'autres sur GitHub
-      - **Anaconda** nous permet d'encapsuler les ressources nécessaires à leurs mises en œuvre dans un environnement qui ne débordent pas sur les autres (nous y reviendrons)
+      - **Anaconda** nous permet d'encapsuler les ressources nécessaires à leurs mises en œuvre dans un environnement qui ne déborde pas sur les autres (nous y reviendrons)
       - **LM Studio** permet de télécharger en un clic les LLM hébergés sur HuggingFace et de les mettre en œuvre 
         - en mode chat (il conserve alors l'historique de la conversation)
-        - ou en mode API (il est alors accessible à partir d'un programme Python
-        - **VS Code** permet d'éditer le code python (ou autre) et le faire tourner dans un terminal  
-    - Sur Colab: Il n'y a plus besoin d'installer le moindre environnement: Colab nous offre un environnement prédéfini sous forme de notebook Jupyter.     
-### Travail en local : Créons notre environnement avec l'aide de l'IA       
+        - ou en mode API (il est alors accessible à partir d'un programme Python)
+      - **VS Code** permet d'éditer le code python (ou autre) et le faire tourner dans un terminal  
+    - **Sur Colab**: Il n'y a plus besoin d'installer le moindre environnement: Colab nous offre un environnement prédéfini sous forme de notebooks Jupyter
+    - **Sur un PC virtuel situé sur le Cloud** : C'est une option en général payante qui vous permet de l'utiliser partout (à condition d'être connecté)  
+#### Travail en local : Créons notre environnement avec l'aide de l'IA :      
 [- Perplexity:- Comment installer Python sur PC Windows? - Comment installer Git ? - Comment installer Anaconda ? Donne le {résultat} sous forme markdown présenté sous forme de chaîne de caractères suivant le format """ {résultat} """. N'écris rien avant, ni après.](https://github.com/jpbrasile/formationIA2.0/wiki/Python,-Git,-Colab-sur-PC)
-- Avec ce prompt : je ne consomme qu'une ressource copilot de Perplexity au lieu de 3 (5 ressources renouvelées toutes les 4 heures) et j'obtiens une réponse que je peux couper/coller dans la page "z1: installation de Python, Git et anaconda sur PC).(En fait, j'ai relancé la requête sans activer copilot et ça marche très bien!) 
-- J'ai mis la page en hyperlien. Celle-ci comporte un hyperlien [BACK] qui permet de revenir à la page initiale. Pour avoir cet hyperlien sans sortir du mode édition, il suffit d'ouvrir une deuxième page web sur le wiki.
+- Avec ce prompt, je ne consomme qu'une ressource copilot de Perplexity au lieu de 3 (5 ressources renouvelées toutes les 4 heures) et j'obtiens une réponse que je peux couper/coller dans la page "z1: installation de Python, Git et anaconda sur PC).(En fait, j'ai relancé la requête sans activer copilot et ça marche très bien aussi!) 
+- J'ai mis la page en hyperlien. Celle-ci comporte un hyperlien [BACK] qui permet de revenir à la page initiale. Pour avoir cet hyperlien sans sortir du mode édition, il suffit d'ouvrir une deuxième page web qui vous permet de naviguer sur le wiki .
 - Je vous laisse le soin de faire de même pour LM Studio et VS code.
 - Vous pouvez de la même manière créer vos propres tutos en fonction de votre contexte:
 
 [Copilot: Tu es un professeur doué avec les enfants et spécialisé dans le langage Python. Fais moi un court simple, concis et amusant pour m'en faire comprendre les bases. Fournis moi le {résultat} sous la forme Markdown en une succession de chaîne de caractères: """ {résultat} """. N'écris rien avant, ni après.](https://github.com/jpbrasile/formationIA2.0/wiki/z1:-Cours-Python-pour-enfant) 
 
-- Comme on est en mode "chat" avec copilot on peux lui demander des prolongements, tout simplement il se souvient du contexte (ici : pour un enfant et en mode markdown". Donc on peut poursuivre:
+- Comme on est en mode "chat" avec copilot on peux lui demander des prolongements tout simplement, il se souvient du contexte (ici : pour un enfant et en mode markdown". Donc on peut poursuivre:
 
 [copilot: et pour comprendre les fonctions ?](https://github.com/jpbrasile/formationIA2.0/wiki/z1:-suite-cours-python) 
  
- ### Travail sur le cloud: Installation de Colab et de google drive avec l'aide de l'IA:
+ #### Travail sur le cloud: Installation de Colab et de Google drive avec l'aide de l'IA:
 [- Perplexity:- Fais moi un tuto complet sous la forme d'un "cheat sheet" de Colab et de Google Drive :leurs installations, les ressources disponibles gratuitement, leurs mises en œuvre. Donne le {résultat} sous forme markdown présenté sous forme de chaîne de caractères suivant le format """ {résultat} """,N'écris rien avant, ni après.](https://github.com/jpbrasile/formationIA2.0/wiki/Python,-Git,-Colab-sur-PC)
 
 Autres possibilités de notebook sur le cloud:  [Deepnote](https://deepnote.com/pricing) et [Kaggle](https://www.kaggle.com/) 
    
-### Disposer d'un PC virtuel gratuit    
+#### Disposer d'un PC virtuel gratuit :    
 [perplexity:Find 6 cloud gpu free plans and put the result of your finding in a {table} that include:   name, key characteristics and web link to their site.  {table} should be in markdown format. You will output this sequence of characters : """ {table} """. Nothing else.](https://github.com/jpbrasile/formationIA2.0/wiki/z1%E2%80%90-Free-Cloud-GPU-plan)
 
 ### Avec quel LLM et environnement Python?
@@ -56,7 +57,7 @@ Notre objectif est de créer un LLM open-source qui, comme pour la version pro d
 - créant le code python susceptible de répondre à la question
 - exécute ce code, le cas échéant plusieurs fois s'il est nécessaire de corriger des erreurs. 
 
-Les LLM aillant la meilleure capacité de créer du code sont évalués dans [canAIcode](https://huggingface.co/spaces/mike-ravkine/can-ai-code-results)
+Les LLM ayant la meilleure capacité de créer du code sont évalués dans [canAIcode](https://huggingface.co/spaces/mike-ravkine/can-ai-code-results)
 ![Capture d'écran 2024-01-12 143740](https://github.com/jpbrasile/formationIA2.0/assets/8331027/4d3e4fe8-3af2-4111-8a00-eb770d2edc44)
 et dans [EvalPlus](https://evalplus.github.io/leaderboard.html)
 ![Capture d'écran 2024-01-12 144451](https://github.com/jpbrasile/formationIA2.0/assets/8331027/94b31da7-d33d-43ac-a028-250f8b34a757)
@@ -69,4 +70,4 @@ Dans Colab, nous suivons [un des liens](https://huggingface.co/docs/transformers
 ### Premiers cas d'école 
 https://github.com/Poly186-AI-DAO/AutoGen-Snake-Game/blob/master/snake_dev_team.py
 
- 
+ [BACK](https://github.com/jpbrasile/formationIA2.0/wiki/02%E2%80%90-Quand-un-homme-a-faim,-il-vaut-mieux-lui-apprendre-%C3%A0-p%C3%AAcher-que-lui-donner-du-poisson)
