@@ -31,7 +31,9 @@ D'ailleurs ce wiki présentera nos requêtes associées aux hyperliens fournissa
       - **VS Code** permet d'éditer le code python (ou autre) et le faire tourner dans un terminal  
     - **Sur Colab**: Il n'y a plus besoin d'installer le moindre environnement: Colab nous offre un environnement prédéfini sous forme de notebooks Jupyter
     - **Sur un PC virtuel situé sur le Cloud** : C'est une option en général payante qui vous permet de l'utiliser partout (à condition d'être connecté)
-    - **Directement sur votre navigateur** :  avec [websd](https://websd.mlc.ai/#text-to-image-generation-demo)  et [web-LLM](https://github.com/mlc-ai/web-llm)
+    - **Directement sur votre navigateur** :  avec [websd](https://websd.mlc.ai/#text-to-image-generation-demo)  et [web-LLM](https://github.com/mlc-ai/web-llm): les modèles sont téléchargés dans le cache lors de leurs premiers emplois. Ensuite les requêtes sont donc bien plus rapide.  
+
+
 #### Travail en local : Créons notre environnement avec l'aide de l'IA :      
 [- Perplexity:- Comment installer Python sur PC Windows? - Comment installer Git ? - Comment installer Anaconda ? Donne le {résultat} sous forme markdown présenté sous forme de chaîne de caractères suivant le format """ {résultat} """. N'écris rien avant, ni après.](https://github.com/jpbrasile/formationIA2.0/wiki/Python,-Git,-Colab-sur-PC)
 - Avec ce prompt, je ne consomme qu'une ressource copilot de Perplexity au lieu de 3 (5 ressources renouvelées toutes les 4 heures) et j'obtiens une réponse que je peux couper/coller dans la page "z1: installation de Python, Git et anaconda sur PC).(En fait, j'ai relancé la requête sans activer copilot et ça marche très bien aussi!) 
