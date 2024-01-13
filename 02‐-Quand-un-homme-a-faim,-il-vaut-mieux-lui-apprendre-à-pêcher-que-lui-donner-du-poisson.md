@@ -63,11 +63,49 @@ et dans [EvalPlus](https://evalplus.github.io/leaderboard.html)
 ![Capture d'écran 2024-01-12 144451](https://github.com/jpbrasile/formationIA2.0/assets/8331027/94b31da7-d33d-43ac-a028-250f8b34a757)
 
 Des améliorations apparaissent très régulièrement, vous pourrez donc choisir le meilleurs candidats correspondants à vos critères en suivant les liens précédents.
+- A ce jour (13/01/2024) Mistral tient la côte:
+Requête HARPA: Le modèle de langage open source Mixtral 8x7B de la startup française Mistral AI a été salué dans une publication récente intitulée "Mixtral of Experts" pour sa supériorité par rapport à la concurrence. Ce modèle de langage dispose d'environ 13 milliards de paramètres, le plaçant bien au-dessus des autres modèles de taille similaire. Mistral AI met en avant plusieurs mérites de Mixtral 8x7B, notamment sa capacité à comprendre plusieurs langues, dont l'anglais et le français.
+
+La startup Mistral AI a également publié ce modèle en tant que torrent, offrant ainsi un accès ouvert à cette technologie avancée. Cette avancée a suscité un vif intérêt dans le domaine de l'intelligence artificielle et a renforcé la position de Mistral AI sur le marché.
+
+Le succès de Mistral AI avec Mixtral 8x7B s'est accompagné d'une importante levée de fonds, faisant de la start-up française une actrice majeure dans le domaine de l'intelligence artificielle. Elle a réussi à rivaliser avec des acteurs bien établis sur le marché, renforçant ainsi sa réputation.
+
+Related queries:
+1. [Modèles de langage open source en IA](https://www.google.com/search?q=Mod%C3%A8les+de+langage+open+source+en+IA)
+2. [Startup Mistral AI](https://www.google.com/search?q=Startup+Mistral+AI)
+3. [Torrents de modèles de langage AI](https://www.google.com/search?q=Torrents+de+mod%C3%A8les+de+langage+AI)
+4. [Levée de fonds pour les startups en IA](https://www.google.com/search?q=Lev%C3%A9e+de+fonds+pour+les+startups+en+IA)
+
+
 En local, leurs mises en œuvre avec LM Studio est très facile. Sinon sur Colab, nous demandons à Perplexity comment faire:
 [perplexity: Donne un guide succinct sur la façon de mettre en œuvre un LLM de HuggingFace sur Colab](https://github.com/jpbrasile/formationIA2.0/wiki/z1:-LLM-sur-Colab)       
-### Installation
-Dans Colab, nous suivons [un des liens](https://huggingface.co/docs/transformers/llm_tutorial) fournit par Perplexity, sans oublier de requérir le "run time type" T4 pour disposer d'un GPU (▼ en haut à droite). Il  dispose lui même d'un lien sur un notebook Colab que nous ouvrons ! 
+### Faire tourner un LLM dan Colab
+Dans Colab nous activons le "run time type" T4 pour disposer d'un GPU (▼ en haut à droite).
+Nous mettons le code suivant dans une cellule : 
+``` Python
+!pip install -qU transformers bitsandbytes accelerate
+
+from transformers import AutoTokenizer
+import transformers
+import torch
+
+model = "mlabonne/Beyonder-4x7b-v2"
+
+tokenizer = AutoTokenizer.from_pretrained(model)
+pipeline = transformers.pipeline(
+    "text-generation",
+    model=model,
+    model_kwargs={"torch_dtype": torch.float16, "load_in_4bit": True},
+)
+
+messages = [{"role": "user", "content": "Explain what a Mixture of Experts is in less than 100 words."}]
+prompt = pipeline.tokenizer.apply_chat_template(messages, tokenize=False, add_generation_prompt=True)
+outputs = pipeline(prompt, max_new_tokens=256, do_sample=True, temperature=0.7, top_k=50, top_p=0.95)
+print(outputs[0]["generated_text"])
+``` 
 ### Premiers cas d'école 
 https://github.com/Poly186-AI-DAO/AutoGen-Snake-Game/blob/master/snake_dev_team.py
+
+- DeepSeekCoder peut être testé sur le [cloud](https://chat.deepseek.com/coder). Il ne réussit pas à créer le code python pour le jeu Snake.
 
  [BACK](https://github.com/jpbrasile/formationIA2.0/wiki/02%E2%80%90-Quand-un-homme-a-faim,-il-vaut-mieux-lui-apprendre-%C3%A0-p%C3%AAcher-que-lui-donner-du-poisson)
