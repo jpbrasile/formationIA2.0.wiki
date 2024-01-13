@@ -107,5 +107,5 @@ print(outputs[0]["generated_text"])
 https://github.com/Poly186-AI-DAO/AutoGen-Snake-Game/blob/master/snake_dev_team.py
 
 - DeepSeekCoder peut être testé sur le [cloud](https://chat.deepseek.com/coder). Il ne réussit pas à créer le code python pour le jeu Snake.
-
+- [Mixtral-8x7B-Instruct-v0.1-GGUF y parvient](https://huggingface.co/TheBloke/Mixtral-8x7B-Instruct-v0.1-GGUF/discussions/1)
  [BACK](https://github.com/jpbrasile/formationIA2.0/wiki/02%E2%80%90-Quand-un-homme-a-faim,-il-vaut-mieux-lui-apprendre-%C3%A0-p%C3%AAcher-que-lui-donner-du-poisson)
