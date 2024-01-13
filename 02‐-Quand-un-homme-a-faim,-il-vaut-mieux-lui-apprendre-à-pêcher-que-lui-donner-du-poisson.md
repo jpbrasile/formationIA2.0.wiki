@@ -20,7 +20,7 @@ Le tableau résumant les capacités de nos outils (en fin de [Home](https://gith
 D'ailleurs ce wiki présentera nos requêtes associées aux hyperliens fournissant la réponse. Ainsi la réponse dans trois mois sera-t-elle différente car l'IA évolue très vite et les solutions d'aujourd'hui ne sont pas celles de demain 
 ## Road Map:
 ### Avec quels outils ?
-- 3 cas sont possibles:
+- 4 options sont possibles:
    - **sur votre PC**: l'avantage est la simplicité du déploiement du LLM, mais il nous faut installer Python, Git ,Anaconda, LM Studio et VS Code
       - **Python** est le langage de programmation que nous allons mettre en œuvre
       - **Git** est un programme qui nous permet de "couper/coller" des logiciels hébergés par d'autres sur GitHub
@@ -30,7 +30,8 @@ D'ailleurs ce wiki présentera nos requêtes associées aux hyperliens fournissa
         - ou en mode API (il est alors accessible à partir d'un programme Python)
       - **VS Code** permet d'éditer le code python (ou autre) et le faire tourner dans un terminal  
     - **Sur Colab**: Il n'y a plus besoin d'installer le moindre environnement: Colab nous offre un environnement prédéfini sous forme de notebooks Jupyter
-    - **Sur un PC virtuel situé sur le Cloud** : C'est une option en général payante qui vous permet de l'utiliser partout (à condition d'être connecté)  
+    - **Sur un PC virtuel situé sur le Cloud** : C'est une option en général payante qui vous permet de l'utiliser partout (à condition d'être connecté)
+    - **Directement sur votre navigateur** :  avec [websd](https://websd.mlc.ai/#text-to-image-generation-demo)  
 #### Travail en local : Créons notre environnement avec l'aide de l'IA :      
 [- Perplexity:- Comment installer Python sur PC Windows? - Comment installer Git ? - Comment installer Anaconda ? Donne le {résultat} sous forme markdown présenté sous forme de chaîne de caractères suivant le format """ {résultat} """. N'écris rien avant, ni après.](https://github.com/jpbrasile/formationIA2.0/wiki/Python,-Git,-Colab-sur-PC)
 - Avec ce prompt, je ne consomme qu'une ressource copilot de Perplexity au lieu de 3 (5 ressources renouvelées toutes les 4 heures) et j'obtiens une réponse que je peux couper/coller dans la page "z1: installation de Python, Git et anaconda sur PC).(En fait, j'ai relancé la requête sans activer copilot et ça marche très bien aussi!) 
