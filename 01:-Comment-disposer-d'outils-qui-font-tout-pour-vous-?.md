@@ -42,7 +42,7 @@ En suivant ces étapes, vous devriez être en mesure de structurer efficacement 
 Donc plus besoin de tuto vous saurez le générer vous même en fonction de vos besoins:
 
 ## Tutoriel [Copilot](https://copilot.microsoft.com/) 
--  j'utilise **GPT4** et **je sais produire des dessins Dall-E 3**. 
+-  J'utilise **GPT4** et **je sais produire des dessins Dall-E 3**. 
 - Voici une liste de ce que je peux faire :
 
     - **Recherche d’informations** : Je peux rechercher des informations sur le web pour répondre à vos questions.
@@ -56,7 +56,7 @@ Donc plus besoin de tuto vous saurez le générer vous même en fonction de vos 
 
 
 
-## Tutoriel Harpa.ai
+## Tutoriel [Harpa.ai](https://harpa.ai/)
 
 **Harpa.ai** est un outil puissant qui intègre GPT-4 et offre une variété de fonctionnalités pour améliorer votre expérience de navigation sur le web. Ce n'est pas seulement un chatbot ; c'est une assistance IA avancée capable d'analyser des pages web, de résumer des vidéos YouTube et de proposer des prompts en fonction du contexte. Voici comment l'utiliser :
 
@@ -69,7 +69,7 @@ Donc plus besoin de tuto vous saurez le générer vous même en fonction de vos 
 - **Prompts Contextuels**: Offre des prompts intelligents en fonction du contexte de la page web.
 - **Activation**: S'active facilement avec un clic ou en utilisant le raccourci Alt+A.
 
-## Tutoriel Perplexity.ai
+## Tutoriel [Perplexity.ai](https://www.perplexity.ai/]
 
 **Perplexity.ai**, également équipé de GPT-4, se distingue par sa capacité à naviguer sur Internet pour répondre aux questions en citant ses sources, fonctionnant efficacement comme un chatbot.
 
