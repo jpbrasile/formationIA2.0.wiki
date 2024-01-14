@@ -31,3 +31,6 @@
 - **Analyse Approfondie :** `Discutez en détail des avantages et des inconvénients de [concept ou proposition].`
 - **Récapitulation Concise :** `Récapitulez de manière concise et complète : [contexte spécifique].`
 - **Combinaison de Techniques :** `Appliquez [Chain of Thought] combinée à [Role Playing] pour une analyse complète de [sujet d'étude].`
+
+
+[BACK](https://github.com/jpbrasile/formationIA2.0/wiki/z1-Road-Map-(WIP))
