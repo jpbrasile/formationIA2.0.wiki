@@ -69,7 +69,7 @@ Donc plus besoin de tuto vous saurez le générer vous même en fonction de vos 
 - **Prompts Contextuels**: Offre des prompts intelligents en fonction du contexte de la page web.
 - **Activation**: S'active facilement avec un clic ou en utilisant le raccourci Alt+A.
 
-## Tutoriel [Perplexity.ai](https://www.perplexity.ai/]
+## Tutoriel [Perplexity.ai](https://www.perplexity.ai/)
 
 **Perplexity.ai**, également équipé de GPT-4, se distingue par sa capacité à naviguer sur Internet pour répondre aux questions en citant ses sources, fonctionnant efficacement comme un chatbot.
 
