@@ -68,6 +68,7 @@ Donc plus besoin de tuto vous saurez le générer vous même en fonction de vos 
 - **Réponse à un mail** : suggère un projet de réponse qu'il ne vous reste plus qu'a ajuster si nécessaire.
 - **Prompts Contextuels**: Offre des prompts intelligents en fonction du contexte de la page web.
 - **Activation**: S'active facilement avec un clic ou en utilisant le raccourci Alt+A.
+![Capture d'écran 2024-01-14 155352](https://github.com/jpbrasile/formationIA2.0/assets/8331027/136cf394-0657-4bf6-a95d-fa4637c8eeda)
 
 ## Tutoriel [Perplexity.ai](https://www.perplexity.ai/)
 
