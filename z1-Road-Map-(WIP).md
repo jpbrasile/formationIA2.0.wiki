@@ -1,7 +1,7 @@
 
 | Niveau        | Objectif                              | Quels LLM ?                             | Mon prompt                                           | RAG                                                   | Scraping                                            | Context                                             | Multimodal                                         | API                                                | GPTs                                               | Agents                                             | RH                                                 |
 |---------------|---------------------------------------|-----------------------------------------|------------------------------------------------------|------------------------------------------------------|-----------------------------------------------------|----------------------------------------------------|---------------------------------------------------|----------------------------------------------------|----------------------------------------------------|----------------------------------------------------|----------------------------------------------------|
-| Débutant      | Utiliser des outils existants          | Copilot, Harpa, Perplexity              | Astuces simples | Ressources existantes (copîlot,perplexity) ou mis en page web (Harpa)| avec Harpa.ai              | Comprendre l'importance du contexte                | Copilot (dessin) et outils on line      | Utilisation de ressources à partir du navigateur                              |           |  | Chat avec Perplexity                |
+| Débutant      | Utiliser des outils existants          | Copilot, Harpa, Perplexity              | Astuces simples | Ressources existantes (copîlot,perplexity) ou mis en page web (Harpa)| avec Harpa.ai              | Prompt: "Synthétise ce que nous venons de discuter en détail"               | Copilot (dessin) et outils on line      | Utilisation de ressources à partir du navigateur                              |           |  | Chat avec Perplexity                |
 | Intermédiaire | Maîtriser les concepts de base         | Choisir son LLM open source           | Formation au prompting   |Technique d'embedding | Formation au scraping                    | MEMGPT et LongGPT             | LLAVA1.5 et ComphyUI | Gorilla            | emploi des GPTs openAI        |     AutoGen         |   |
 | Avancé        | Maîtriser l'état de l'art actuel       | Finetuning, Création de MOE | Prompt optimisé par programmation                   | Création de base de données locales       | AgentSearch et Wiki search | Gestion avancée du contexte (compactage)                        | Développement de solutions multimodales personnalisées | Conception d'API robustes pour des applications à grande échelle | Utilisation de GPT-4 et autres modèles avancés     | Développement d'agents autonomes capables d'apprentissage continu | Stratégies pour le développement de talents en IA et gestion des changements technologiques |
 
@@ -99,3 +99,40 @@ Tests : Utilisez des frameworks comme Jest (pour JavaScript) ou PyTest (pour Pyt
 
 Déploiement : Netlify est idéal pour les projets front-end simples, tandis que Heroku offre plus de flexibilité pour les applications full-stack. Le déploiement sur ces plateformes implique généralement de lier votre repository Git et de suivre un processus de déploiement continu. Pour une application basée sur Node.js, Heroku gère automatiquement les détails du serveur, ce qui facilite le processus pour les débutants."
 Ce format de réponse offre une explication plus approfondie à chaque étape, répondant ainsi à la demande de l'utilisateur pour des informations plus détaillées et contextuelles.
+
+
+## Comment Faire un Bon Prompt
+
+### Clarté
+- **Définir clairement l'objectif :** Spécifier ce que vous voulez obtenir du modèle.
+- **Langage précis :** Utiliser un langage clair et direct pour éviter les ambiguïtés.
+
+### Concision
+- **Brefs et directs :** Garder les prompts courts pour éviter de diluer l'objectif.
+- **Éliminer le superflu :** Supprimer les informations non essentielles.
+
+### Contexte
+- **Fournir un contexte nécessaire :** Inclure des informations pertinentes pour la compréhension.
+- **Pas de surcharge :** Éviter de donner trop de détails qui pourraient embrouiller.
+
+### Stratégies Spécifiques
+- **Chain of Thought :** Utiliser pour des problèmes complexes, en décomposant les étapes.
+- **Role Playing :** Adopter un point de vue ou un rôle spécifique pour des réponses personnalisées.
+- **Tree of Thought :** Explorer différentes branches ou possibilités d'un sujet.
+
+### Adaptation
+- **Flexibilité :** Adapter le style du prompt en fonction des besoins spécifiques.
+- **Apprentissage par essais et erreurs :** Affiner les prompts en fonction des réponses obtenues.
+
+| Objectif                       | Template                                                      | Exemple                                                                                          |
+|--------------------------------|---------------------------------------------------------------|-------------------------------------------------------------------------------------------------|
+| Chain of Thought               | "Pour résoudre [problème], considérons les étapes suivantes: [étapes]." | "Pour résoudre [un problème de mathématiques complexe], considérons les étapes suivantes: [décomposer le problème, identifier les formules nécessaires, appliquer les étapes une à une]." |
+| Tree of Thought                | "Explorons les différentes options pour [situation] : [options]." | "Explorons les différentes options pour [choisir un cadeau d'anniversaire] : [considérer les intérêts de la personne, fixer un budget, explorer des idées uniques]." |
+| Question Simple avec Contexte  | "En tant que [rôle], comment puis-je aborder [problème/contexte] ?" | "En tant que [manager d'équipe], comment puis-je aborder [l'amélioration de la communication au sein de l'équipe] ?" |
+| Role Playing                   | "Si j'étais [personnage/role], comment résoudrais-je [problème] ?" | "Si j'étais [un chef cuisinier], comment résoudrais-je [le défi de créer un menu innovant] ?" |
+| Format de Sortie Spécifique    | "Liste les [informations] sous forme de points clés."            | "Liste les [avantages de l'apprentissage en ligne] sous forme de points clés."                 |
+| Reformulation Concise          | "Résume [texte/contenu] en quelques phrases claires."           | "Résume [un article scientifique complexe] en quelques phrases claires."                       |
+| Reformulation Détaillée        | "Développe sur [concept/argument] en détail."                   | "Développe sur [les impacts du changement climatique] en détail."                              |
+| Analyse Critique               | "Quels sont les points forts et les points faibles de [argument/idée] ?" | "Quels sont les points forts et les points faibles de [l'utilisation des énergies renouvelables] ?" |
+| Réponse avec Human Feedback    | "Non, [réponse initiale]. Tu peux mieux faire parce que [raison]." | "Non, [les coûts sont trop élevés]. Tu peux mieux faire parce que [il existe des alternatives plus abordables]." |
+| Combinaison de Techniques      | "Utilise [technique 1] et [technique 2] pour explorer [sujet]."  | "Utilise [Chain of Thought] et [Analyse Critique] pour explorer [les stratégies de marketing numérique]." |
