@@ -84,9 +84,9 @@ Donc plus besoin de tuto vous saurez le générer vous même en fonction de vos 
 
 
 
-- [Harpa.ai](https://harpa.ai/): sait mettre en œuvre GPT4 si on en dispose, **sait analyser une page ouverte, résumer une vidéo YouTube.** Il propose des prompts suivant le contexte. Mais ce n'est pas un Chatbot non plus. S'ouvre en un clic (Alt-a)
-- [Perplexity.ai](https://www.perplexity.ai/). Dispose aussi de **GPT4. Surfe sur internet pour donner une réponse à une requête en citant ses sources**. C'est un chatbot! . Ainsi à la requête "donne moi un guide paour Harpa.ai, il donne:
-
+- [Harpa.ai](https://harpa.ai/): sait mettre en œuvre GPT4 si on en dispose, **sait analyser une page ouverte, résumer une vidéo YouTube.** Il propose des prompts préétablis suivant le contexte. S'ouvre en un clic (Alt-a)
+- [Perplexity.ai](https://www.perplexity.ai/). Dispose aussi de **GPT4. Surfe sur internet pour donner une réponse à une requête en citant ses sources**. C'est un chatbot! . Ainsi à la requête "donne moi un guide pour Harpa.ai", il donne:
+```
 HARPA AI is a versatile Google Chrome extension designed to enhance your web browsing and automation tasks by integrating artificial intelligence capabilities. Here's a guide on how to use HARPA AI:
 
 Setting up HARPA AI
@@ -139,9 +139,9 @@ Conclusion
 HARPA AI is designed to be user-friendly and does not require registration to start using its core functionality. It's a freemium app with premium paid features, but you can try the app before making a purchase. HARPA AI is optimized for speed and performance and is an ideal tool for anyone looking to leverage AI for web browsing and automation tasks
 [6](https://harpa.ai/)
 .  
-
+```
 - **J'ai demandé à perplexity de me dire comment choisir entre les trois logiciels:**:
-
+```
 Harpa.ai, Perplexity.ai et Microsoft Copilot sont trois outils d'intelligence artificielle qui ont des utilisations spécifiques en fonction de vos besoins.
 Harpa.ai est une extension de navigateur alimentée par l'IA qui permet d'intégrer ChatGPT dans votre navigateur web pour exécuter des invites de ChatGPT sensibles à la page, afficher des réponses de ChatGPT et extraire des mots-clés SEO à partir de pages web. Il peut également surveiller le contenu des sites web pour détecter automatiquement les baisses de prix et les produits de retour en stock. Harpa.ai est particulièrement utile pour l'automatisation web et la surveillance des sites web
 [1](https://harpa.ai/guides)
@@ -160,3 +160,4 @@ Microsoft Copilot est intégré dans les applications Microsoft 365 que vous uti
 [12](https://learn.microsoft.com/en-us/microsoft-365-copilot/microsoft-365-copilot-setup)
 .
 En résumé, utilisez Harpa.ai pour l'automatisation et la surveillance web, Perplexity.ai pour la découverte d'informations et l'exploration de sujets, et Microsoft Copilot pour améliorer la productivité au travail.
+```
