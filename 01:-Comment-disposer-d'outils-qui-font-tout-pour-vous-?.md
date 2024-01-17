@@ -2,10 +2,10 @@ Il faut en priorité:
 - Pouvoir retrouver rapidement ce que vous avez appris (car on oublie vite)
 - Disposer d'outils IA qui réponde à toutes vos questions.    
 ## Retrouver rapidement ce que vous avez appris
-Il vous suffit de structurer le résultat de vos travaux sous la forme d'un wiki Github. Voilà le guide pour le faire généré par perplexity.ai:
+- Il vous suffit de structurer le résultat de vos travaux sous la forme d'un wiki Github. Voilà le guide pour le faire généré par perplexity.ai:
 
-Je voudrais retrouver rapidement ce que j'apprends en structurant le résultat de mes travaux sous la forme d'un wiki Github. comment faire, donne le résultat avec le style markdown   ?
-
+- "Je voudrais retrouver rapidement ce que j'apprends en structurant le résultat de mes travaux sous la forme d'un wiki Github. comment faire, donne le résultat avec le style markdown   ?"
+```
 Sources
 https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis favicon
 https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax favicon
@@ -37,7 +37,7 @@ Clonage des wikis sur votre ordinateur : Chaque wiki offre un moyen facile de cl
 [11](https://stackoverflow.com/questions/14901245/how-to-style-a-json-block-in-github-wiki)
 
 En suivant ces étapes, vous devriez être en mesure de structurer efficacement vos travaux sur l'IA sous la forme d'un wiki Github.
-
+```
 ## Disposer d'outils IA qui réponde à toutes vos questions  
 Donc plus besoin de tuto vous saurez le générer vous même en fonction de vos besoins:
 
@@ -62,7 +62,7 @@ Donc plus besoin de tuto vous saurez le générer vous même en fonction de vos 
 
 ### Caractéristiques et Configuration
 
-- **Intégration de GPT-4**: Harpa.ai est équipé de la dernière technologie GPT-4 (32k tokens de contexte) . Mais dispose aussi de GPT3.5 (ultra-rapide)  
+- **Intégration de GPT-4**: Harpa.ai est équipé de la dernière technologie GPT-4 (32k tokens de contexte) si vous êtes abonné. Mais dispose aussi de GPT3.5 (ultra-rapide)  
 - **Analyse de Page Web**: Capable d'analyser et d'interagir avec le contenu des pages web ouvertes avec le navigateur Chrome.
 - **Résumé de Vidéo YouTube**: Peut fournir des résumés concis de vidéos YouTube.
 - **Réponse à un mail** : suggère un projet de réponse qu'il ne vous reste plus qu'a ajuster si nécessaire.
@@ -72,19 +72,19 @@ Donc plus besoin de tuto vous saurez le générer vous même en fonction de vos 
 
 ## Tutoriel [Perplexity.ai](https://www.perplexity.ai/)
 
-**Perplexity.ai**, également équipé de GPT-4, se distingue par sa capacité à naviguer sur Internet pour répondre aux questions en citant ses sources, fonctionnant efficacement comme un chatbot.
+**Perplexity.ai**, équipé de GPT-4, se distingue par sa capacité à naviguer sur Internet pour répondre aux questions en citant ses sources, fonctionnant efficacement comme un chatbot.
 
 ### Utilisation
 
 - **Recherche sur Internet**: Capable de naviguer et de rechercher sur Internet pour fournir des réponses éclairées correspondant à la requête.
 - **Citation de Sources**: Cite ses sources pour une transparence et une vérifiabilité accrues.
 - **Chatbot Intégré**: Interagit comme un chatbot avancé, répondant à une variété de requêtes.
-- **Guide pour Harpa.ai**: Par exemple, en demandant "donne-moi un guide pour Harpa.ai", Perplexity.ai fournit des informations détaillées et utiles.
+- **Guide pour Harpa.ai**: Par exemple, en demandant "donne moi un guide pour Harpa.ai", Perplexity.ai fournit des informations détaillées et utiles.
 
 
 
 
-- [Harpa.ai](https://harpa.ai/): dispose de **GPT4**, **sait analyser une page ouverte, résumer une video youtube.** Il propose des prompts suivant le contexte. Mais ce n'est pas un chatbot non plus. S'ouvre en un clic (Alt-a)
+- [Harpa.ai](https://harpa.ai/): sait mettre en œuvre GPT4 si on en dispose, **sait analyser une page ouverte, résumer une vidéo YouTube.** Il propose des prompts suivant le contexte. Mais ce n'est pas un Chatbot non plus. S'ouvre en un clic (Alt-a)
 - [Perplexity.ai](https://www.perplexity.ai/). Dispose aussi de **GPT4. Surfe sur internet pour donner une réponse à une requête en citant ses sources**. C'est un chatbot! . Ainsi à la requête "donne moi un guide paour Harpa.ai, il donne:
 
 HARPA AI is a versatile Google Chrome extension designed to enhance your web browsing and automation tasks by integrating artificial intelligence capabilities. Here's a guide on how to use HARPA AI:
